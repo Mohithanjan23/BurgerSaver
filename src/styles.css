@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+/* Global Styles */
+html,
+body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    @apply bg-gray-50 text-slate-800;
+}
+
+/* Scrollbar hiding for clean UI */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+@theme {
+    --color-primary-50: #fffbeb;
+    --color-primary-100: #fef3c7;
+    --color-primary-200: #fde68a;
+    --color-primary-300: #fcd34d;
+    --color-primary-400: #fbbf24;
+    --color-primary-500: #f59e0b;
+    --color-primary-600: #d97706;
+    --color-primary-700: #b45309;
+    --color-primary-800: #92400e;
+    --color-primary-900: #78350f;
+
+    --color-burger-bun: #ed8936;
+    --color-burger-meat: #7f1d1d;
+    --color-burger-cheese: #ecc94b;
+    --color-burger-lettuce: #48bb78;
+    --color-burger-tomato: #f56565;
+
+    --font-sans: Inter, sans-serif;
+}
